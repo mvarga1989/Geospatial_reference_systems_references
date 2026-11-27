@@ -18,7 +18,7 @@
      - [2-3 Radii of curvatures on the ellipsoid, Mehdi Eshagh](https://www.youtube.com/watch?v=qEs0lto8UpI)
      - [2-4 Normal section Azimuth and Geodesic](https://www.youtube.com/watch?v=CDWOPwxyWfU)
      - [3-8 Basic in spherical trigonometry, Mehdi Eshagh](https://www.youtube.com/watch?v=pFMNWmOJfOc)
-     - [3-9 Convergence of meridians, Mehdi Eshagh]()
+     - 3-9 Convergence of meridians, Mehdi Eshagh (link missing, see the [Geodetic Reference Systems playlist](https://www.youtube.com/playlist?list=PLd8uIwM4FQUDxdiVGOz77ohpB-lCL31Tl))
      - [3-11 Direct and inverse problems on an ellipsoidal datum, Mehdi Eshagh](https://www.youtube.com/watch?v=pPI62ngh9T0)
    - [Normal section, azimuth and geodesic](https://www.youtube.com/watch?v=CDWOPwxyWfU)
 
@@ -50,21 +50,28 @@
 ### Celestial reference systems
    - [Free precession of an ellipsoid](https://www.youtube.com/watch?v=uJZ6frVxABE)
    - [Where is it? celestial coordinates explained](https://www.youtube.com/watch?v=S0R8M7CQbVA)
-       - [DORIS the space surveyor (EN)](https://youtu.be/CaIAkwMTzmk)
-	   - [Lunar Ranging](https://youtu.be/RMLGkrpxaSQ)
-	   - [Doris, network of stations (EN)](https://www.youtube.com/watch?v=qQdqEAl06C4)
-	   - [Why this observatory fires lasers at satellites](https://www.youtube.com/watch?v=vdvIY0CJaXw)
-	   - [Space Geodesy With NASA Scientist Chopo Ma | VLBI GSFS Interferometry Science Video](https://youtu.be/EWPetzfPUtA)
-	   - [Measuring Earth's Orientation with Very Long Baseline Interferometry](https://youtu.be/XcSZjT3oDSY)
-	   - [Very Long Baseline Interferometry](https://youtu.be/PX6ab3J-1V0)
+   - [DORIS the space surveyor (EN)](https://youtu.be/CaIAkwMTzmk)
+   - [Lunar Ranging](https://youtu.be/RMLGkrpxaSQ)
+   - [Doris, network of stations (EN)](https://www.youtube.com/watch?v=qQdqEAl06C4)
+   - [Why this observatory fires lasers at satellites](https://www.youtube.com/watch?v=vdvIY0CJaXw)
+   - [Space Geodesy With NASA Scientist Chopo Ma | VLBI GSFS Interferometry Science Video](https://youtu.be/EWPetzfPUtA)
+   - [Measuring Earth's Orientation with Very Long Baseline Interferometry](https://youtu.be/XcSZjT3oDSY)
+   - [Very Long Baseline Interferometry](https://youtu.be/PX6ab3J-1V0)
     
+# Reference registries and services
+- [EPSG Geodetic Parameter Dataset](https://epsg.org/)
+- [PROJ coordinate transformation software](https://proj.org/)
+- [ITRF – International Terrestrial Reference Frame](https://itrf.ign.fr/)
+- [IERS – International Earth Rotation and Reference Systems Service](https://www.iers.org/)
+- [EUREF – ETRS89 and EUREF Permanent GNSS Network](https://www.epncb.oma.be/)
+
 # Short video (~10 min) sources (random interesting topics)
 - [Eratosthenes - Measuring the Circumference of Earth](https://www.youtube.com/watch?v=14d-GonvB9A)
 - [Non Euclidean Geodesics!!](https://www.youtube.com/watch?v=KsdIuVByfMc)
 - [Determine Longitude](https://www.youtube.com/watch?v=vvNXv05646M)
 
 # Profiles
-- Professor Don Boyes, Torontp
+- Professor Don Boyes, Toronto
 - Mehdi Eshagh
 - Arnaldo gagula channel [Geodesy and surveying](https://www.youtube.com/@arnaldogagulayt6053)
 
